@@ -2,7 +2,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
 const entry =
-  "3% left. You've refreshed the delivery map 31 times. The rider isn't powered by optimism.";
+  "3%, brightness at 100%, delivery map refreshed 31 times. I cannot convert your optimism into electricity.";
 
 if (entry.includes("\n") || entry.includes("\r")) {
   throw new Error("Entry must be a single line.");

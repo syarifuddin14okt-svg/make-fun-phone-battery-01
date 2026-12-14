@@ -2,11 +2,11 @@
 
 # What Your Phone Battery Really Thinks of You
 
-> 3% left. You've refreshed the delivery map 31 times. The rider isn't powered by optimism.
+> 3%, brightness at 100%, delivery map refreshed 31 times. I cannot convert your optimism into electricity.
 
 ## Why
 
-One ordinary, recognisable habit does all the work: compulsively refreshing a delivery map. The first draft used a semicolon and an extra "your"; the revision cuts that word and splits the line into three deadpan beats, so the verdict lands harder. At 15 words and 89 characters, it stays well inside the limit.
+Two specific, wasteful details — full brightness and 31 delivery-map refreshes — set up the battery's own deadpan verdict in first person. At 16 words and 105 characters, it stays well inside the limit.
 
 ## Run
 
